@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>FocusFlow | Simple focus. Clear tasks.</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="onboardingOverlay" class="onboarding hidden">
+    <div class="onboarding-box">
+        <h2>Welcome to FocusFlow 👋</h2>
+
+        <p>Here’s how to use it:</p>
+
+        <ul>
+            <li>🟥 Red = overdue (do these first)</li>
+            <li>⭐ High priority tasks rise to the top</li>
+            <li>🎯 Focus Mode hides distractions</li>
+            <li>📅 Today button shows only today’s tasks</li>
+            <li>☀️ Dark mode reduces eye strain</li>
+        </ul>
+
+        <button id="closeOnboarding">Got it</button>
+    </div>
+</div>
+    <div id="errorPopup" class="error-popup"></div>
+    <div class="container">
+        <div class="input-section">
+    <div class="top-bar">
+        <h1>FocusFlow</h1>
+        <button id="darkModeBtn" class="dark-toggle">
+            🌙
+        </button>
+    </div>
+<div class="input-section">
+    
+    <!-- TOP ROW -->
+    <div class="top-row">
+        <input type="text" id="taskInput" placeholder="Enter a Task!">
+        <input type="text" id="taskDescription" placeholder="Enter Description">
+        <select id="prioritySelect">
+            <option value="high">High</option>
+            <option value="medium" selected>Medium</option>
+            <option value="low">Low</option>
+        </select>
+        <input type="datetime-local" id="dueDateInput">
+        <button id="addTaskBtn">Add</button>
+    </div>
+
+    <!-- MIDDLE ROW -->
+    <div class="middle-row">
+        <button id="todayBtn">Today</button>
+        <button id="focusBtn">Focus Mode</button>
+    </div>
+
+    <!-- BOTTOM ROW -->
+    <div class="bottom-row">
+        <button id="clearAllBtn">Clear All</button>
+    </div>
+
+</div>
+        </div>
+        <div id="taskStats">
+            <span id="totalTasks">Total: 0</span>
+            <span id="todoTasks">To Do: 0</span>
+            <span id="completedTasks">Completed: 0</span>
+        </div>  
+        <ul id="taskList"></ul>
+    </div>
+    <script src="script.js"></script>
+</div>
+
+<button id="helpBtn" class="help-btn">?</button>
+</body>
+</html>
